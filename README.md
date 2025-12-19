@@ -1,6 +1,6 @@
-Simple REST API(CRUD)
+#Simple Shopping Item Logger - REST API(CRUD)#
 
-Context
+##Context##
 Website for users to log shopping items, storing items by item name and cost of buying item.
 Automatic allocation of ID for each item logged.
 
@@ -12,8 +12,8 @@ System should allow users to:
 5) DELETE: Delete item by ID
 
 Objective
-Narrow scope project to explore and utilise RESTful APIs using CRUD functions.
-Showcase understanding of RESTful APIs
+*Narrow scope project to explore and utilise RESTful APIs using CRUD functions.
+Showcase understanding of RESTful APIs*
 
 Pre-Conditions
 1) Node.js installed
@@ -22,10 +22,10 @@ To run(bash):
 1) cd .\simple_crud_api\
 
 Run Final (node index.js)
-- npm start
+- **npm start**
 
 Run for continuous testing/ debugging (nodemon index.js)
-- npm run dev
+- **npm run dev**
 
 -------------------------------------------------------------------------------------------------
 Test with Postman
