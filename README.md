@@ -1,6 +1,6 @@
-#Simple Shopping Item Logger - REST API(CRUD)#
+#Simple Shopping Item Logger - REST API(CRUD)
 
-##Context##
+##Context
 Website for users to log shopping items, storing items by item name and cost of buying item.
 Automatic allocation of ID for each item logged.
 
